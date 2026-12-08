@@ -1163,6 +1163,12 @@ a:hover {
   white-space: nowrap;
 }
 
+.data-table--left td:last-child,
+.data-table--left th:last-child {
+  text-align: start;
+  white-space: normal;
+}
+
 .price-emphasis {
   font-weight: 600;
   color: var(--text-primary);
