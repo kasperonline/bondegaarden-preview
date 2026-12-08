@@ -1295,6 +1295,24 @@ a:hover {
   border-radius: var(--radius-md);
 }
 
+/* Stacked medium-large photo column for taller editorial text sections */
+.photo-stack {
+  display: grid;
+  gap: 1.15rem;
+  max-inline-size: 32rem;
+}
+
+.photo-stack figure {
+  margin: 0;
+}
+
+.photo-stack img {
+  inline-size: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+}
+
 /* Key-Value Definition List (Kontakt / Åbningstider / Havrehalm / Tækkerør) */
 .info-dl {
   margin: 0;
