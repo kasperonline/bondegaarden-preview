@@ -381,6 +381,7 @@ a:hover {
   list-style: none;
   margin: 0;
   padding: 0.75rem;
+  white-space: normal;
   position: fixed;
   inset: auto;
   inset-block-start: calc(var(--header-height) + 0.5rem);
@@ -478,6 +479,7 @@ a:hover {
   display: flex;
   align-items: center;
   gap: 0.35rem;
+  white-space: nowrap;
   inline-size: auto;
   max-inline-size: none;
   block-size: auto;
