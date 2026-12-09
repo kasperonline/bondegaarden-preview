@@ -352,7 +352,7 @@ a:hover {
   min-block-size: 44px;
   padding-inline: 0.9rem;
   font: inherit;
-  font-size: var(--text-body);
+  font-size: 1rem;
   font-weight: 600;
   color: inherit;
   background: transparent;
@@ -419,7 +419,7 @@ a:hover {
   min-block-size: 44px;
   padding: 0.5rem 0.85rem;
   font-family: var(--font-body);
-  font-size: var(--text-body);
+  font-size: 1rem;
   font-weight: 500;
   color: var(--text-primary);
   text-decoration: none;
