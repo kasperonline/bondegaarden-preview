@@ -42,13 +42,13 @@
   /* Exempt architectural hero & wordmark scales */
   --text-hero: clamp(2.75rem, 6.2vw, 5.125rem);
   --text-page-title: clamp(2.25rem, 4.4vw, 3.625rem);
-  --text-wordmark: 1.25rem;
+  --text-wordmark: 1.5rem;
 
   /* Layout rhythm */
   --container-max: 76rem;
   --gutter: clamp(1.25rem, 4vw, 3rem);
   --section-py: clamp(4rem, 8vw, 6.75rem);
-  --header-height: 4.75rem;
+  --header-height: 5.25rem;
 
   /* Motion */
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
@@ -323,8 +323,8 @@ a:hover {
 }
 
 .site-brand__icon {
-  inline-size: 2.15rem;
-  block-size: 2.15rem;
+  inline-size: 2.6rem;
+  block-size: 2.6rem;
   object-fit: contain;
   border-radius: 50%;
   background: #ffffff;
@@ -352,7 +352,7 @@ a:hover {
   min-block-size: 44px;
   padding-inline: 0.9rem;
   font: inherit;
-  font-size: var(--text-sm);
+  font-size: var(--text-body);
   font-weight: 600;
   color: inherit;
   background: transparent;
@@ -418,7 +418,7 @@ a:hover {
   min-block-size: 44px;
   padding: 0.5rem 0.85rem;
   font-family: var(--font-body);
-  font-size: var(--text-sm);
+  font-size: var(--text-body);
   font-weight: 500;
   color: var(--text-primary);
   text-decoration: none;
@@ -445,8 +445,8 @@ a:hover {
 }
 
 .dropdown-chevron {
-  inline-size: 0.9rem;
-  block-size: 0.9rem;
+  inline-size: 1.05rem;
+  block-size: 1.05rem;
   flex-shrink: 0;
   transition: transform var(--dur-fast) var(--ease-out);
 }
@@ -776,7 +776,7 @@ a:hover {
   min-block-size: 44px;
   padding: 0.5rem 0.9rem;
   font-family: var(--font-body);
-  font-size: var(--text-sm);
+  font-size: var(--text-body);
   font-weight: 500;
   color: #ffffff;
   background-color: rgba(22, 34, 12, 0.62);

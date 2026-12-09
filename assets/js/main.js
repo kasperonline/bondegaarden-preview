@@ -119,7 +119,16 @@
 
     siteMenu.addEventListener('toggle', (event) => {
       if (!header.classList.contains('is-wide')) {
-        menuButton?.setAttribute('aria-expanded', event.newState === 'open' ? 'true' : 'false');
+        const isOpen = event.newState === 'open';
+        menuButton?.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        if (!isOpen) {
+          for (const item of dropdowns) {
+            const t = item.querySelector('.dropdown-trigger');
+            const s = item.querySelector('.dropdown-list');
+            if (s) s.hidden = true;
+            t?.setAttribute('aria-expanded', 'false');
+          }
+        }
       }
     });
 
@@ -142,6 +151,17 @@
         }
         event.preventDefault();
         const willOpen = submenu.hidden;
+        if (willOpen) {
+          for (const other of dropdowns) {
+            if (other === item) continue;
+            const otherTrigger = other.querySelector('.dropdown-trigger');
+            const otherSubmenu = other.querySelector('.dropdown-list');
+            if (otherSubmenu && !otherSubmenu.hidden) {
+              otherSubmenu.hidden = true;
+              otherTrigger?.setAttribute('aria-expanded', 'false');
+            }
+          }
+        }
         submenu.hidden = !willOpen;
         trigger.setAttribute('aria-expanded', String(willOpen));
       });
